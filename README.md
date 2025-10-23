@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-# tugas_crud_swagger
-=======
 # 🧠 User Management API (CRUD + JWT + Swagger)
 
 Proyek ini adalah REST API berbasis **Express.js** dengan fitur:
@@ -28,8 +25,3 @@ STMIK Amikom Surakarta
 2213010460
 Tugas Asynchronous 3 — Back-End Development
 ```
-
----
->>>>>>> 7690daf (First commit)
-"# crud-jwt" 
-"# crud-jwt" 
